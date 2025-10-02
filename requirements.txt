@@ -1,0 +1,17 @@
+# Core app
+streamlit>=1.37.0
+pillow>=10.0.0
+
+# OCR + Image Processing
+pytesseract>=0.3.10
+opencv-python-headless>=4.10.0
+numpy>=1.25.0
+easyocr>=1.7.1
+
+# LLM / AI
+langchain>=0.2.0
+openai>=1.0.0
+
+# Utilities
+tqdm>=4.66.0
+python-dotenv>=1.0.0
